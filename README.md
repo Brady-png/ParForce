@@ -1,16 +1,6 @@
-<h1 align="center">Particle Forcing</h1>
-<p align="center"><strong>Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation</strong></p>
-
-<p align="center">
-  Liang Dong<sup>1,2</sup>, Haowen Xu<sup>1</sup>, Tieyue Yin<sup>1,3</sup>, Yunfeng Wu<sup>1,4</sup>,<br>
-  Jun Sun<sup>3</sup>, Songhua Liu<sup>1,*</sup>, Yingtian Zou<sup>1,*</sup>
-</p>
-
-<p align="center">
-  <sup>1</sup> Shanghai Jiao Tong University · <sup>2</sup> Carnegie Mellon University<br>
-  <sup>3</sup> Nanjing University · <sup>4</sup> The University of Hong Kong<br>
-  <small>* Corresponding authors</small>
-</p>
+<h1 align="center">
+  <img src="assets/parforce-readme-banner.gif" width="960" alt="Particle Forcing. Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation. Liang Dong (1,2), Haowen Xu (1), Tieyue Yin (1,3), Yunfeng Wu (1,4), Jun Sun (3), Songhua Liu (1, corresponding), and Yingtian Zou (1, corresponding). 1 Shanghai Jiao Tong University, 2 Carnegie Mellon University, 3 Nanjing University, 4 The University of Hong Kong.">
+</h1>
 
 <p align="center">
     <a href="https://brady-png.github.io/parforce-project/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=flat" height="28" alt="Project page"></a>
@@ -23,6 +13,28 @@
 </p>
 
 ParForce uses projected particles and surface depth to guide motion and occlusion. A distilled four-step student generates video from a first frame and text.
+
+## Results
+
+### Teacher
+
+Particle and surface-depth conditions with the generated video.
+
+| Soft body in wind | Red wine pour | Milk pour |
+| :---: | :---: | :---: |
+| <img src="assets/teacher-curtain.gif" width="290" alt="Soft body in wind"> | <img src="assets/teacher-red-wine-pour.gif" width="290" alt="Red wine pour"> | <img src="assets/teacher-milk-pour.gif" width="290" alt="Milk pour"> |
+
+| Die on fabric | Pull books | Dominoes |
+| :---: | :---: | :---: |
+| <img src="assets/teacher-die.gif" width="290" alt="Die on fabric"> | <img src="assets/teacher-book-pull.gif" width="290" alt="Pull books"> | <img src="assets/teacher-dominoes.gif" width="290" alt="Dominoes"> |
+
+### Student
+
+Both models use four steps with the same first frame and prompt. Red numbers show the Physics-IQ score gain over H3 Turbo.
+
+| Roll into box <img src="assets/student-roll-into-box-gain.png" height="13" alt="+61.99"> | Paper smoke <img src="assets/student-paper-smoke-gain.png" height="13" alt="+43.55"> | Ball and block fall <img src="assets/student-ball-and-block-fall-gain.png" height="13" alt="+42.15"> |
+| :---: | :---: | :---: |
+| <img src="assets/student-roll-into-box.gif" width="290" alt="Roll into box"> | <img src="assets/student-paper-smoke.gif" width="290" alt="Paper smoke"> | <img src="assets/student-ball-and-block-fall.gif" width="290" alt="Ball and block fall"> |
 
 ## Method
 
