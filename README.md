@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a>
-p>
+</p>
 
 <p align="center">
   <img src="assets/teaser.webp" width="960" alt="ParForce-generated videos with their projected particles and surface-depth sequences.">
