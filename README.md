@@ -30,21 +30,18 @@ ParForce uses projected particles and surface depth to guide motion and occlusio
 
 Particle and surface-depth conditions with the generated video.
 
-| Soft body in wind | Red wine pour | Milk pour |
-| :---: | :---: | :---: |
-| <img src="assets/teacher-curtain.gif" width="228" alt="Soft body in wind"> | <img src="assets/teacher-red-wine-pour.gif" width="228" alt="Red wine pour"> | <img src="assets/teacher-milk-pour.gif" width="228" alt="Milk pour"> |
-
-| Die on fabric | Pull books | Dominoes |
-| :---: | :---: | :---: |
-| <img src="assets/teacher-die.gif" width="228" alt="Die on fabric"> | <img src="assets/teacher-book-pull.gif" width="228" alt="Pull books"> | <img src="assets/teacher-dominoes.gif" width="228" alt="Dominoes"> |
+<p align="center">
+  <img src="assets/parforce-teacher-row-1.gif" width="100%" alt="Teacher: soft body in wind, red wine pour, and milk pour, each with particle and depth conditions."><br>
+  <img src="assets/parforce-teacher-row-2.gif" width="100%" alt="Teacher: die on fabric, pull books, and dominoes, each with particle and depth conditions.">
+</p>
 
 ### Student
 
 Both models use four steps with the same first frame and prompt. Red numbers show the Physics-IQ score gain over H3 Turbo.
 
-| Roll into box <img src="assets/student-roll-into-box-gain.png" height="13" alt="+61.99"> | Paper smoke <img src="assets/student-paper-smoke-gain.png" height="13" alt="+43.55"> | Ball and block fall <img src="assets/student-ball-and-block-fall-gain.png" height="13" alt="+42.15"> |
-| :---: | :---: | :---: |
-| <img src="assets/student-roll-into-box.gif" width="228" alt="Roll into box"> | <img src="assets/student-paper-smoke.gif" width="228" alt="Paper smoke"> | <img src="assets/student-ball-and-block-fall.gif" width="228" alt="Ball and block fall"> |
+<p align="center">
+  <img src="assets/parforce-student-row.gif" width="100%" alt="ParForce Student vs. H3 Turbo: Roll into box 88.51 vs. 26.52 (+61.99), paper smoke 96.38 vs. 52.83 (+43.55), and ball and block fall 48.60 vs. 6.45 (+42.15).">
+</p>
 
 ## Method
 
