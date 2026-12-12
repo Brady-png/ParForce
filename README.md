@@ -35,19 +35,8 @@ Particle and surface-depth conditions with the generated video.
   <img src="assets/parforce-teacher-row-2.gif" width="100%" alt="Teacher: die on fabric, pull books, and dominoes, each with particle and depth conditions.">
 </p>
 
-**Teacher benchmark.** 150 paired cases. Bold indicates the best result within each backbone. V-Int. and P-Phys. are VLM pass rates for visual integrity and physical plausibility.
+<img src="assets/parforce-paper-table-1-teacher.png" width="100%" alt="Paper Table 1. Teacher benchmark on 150 paired cases, with comparisons within each backbone.">
 
-| Method | Backbone | FID ↓ | FVD ↓ | LPIPS ↓ | PSNR ↑ | SSIM ↑ | EPE ↓ | Canny F1 ↑ | D-nRMSE ↓ | V-Int. ↑ | P-Phys. ↑ |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Tora | CogVideoX 5B | 45.05 | 424.8 | 0.166 | 26.22 | 0.914 | 6.443 | 0.653 | 0.089 | 0.413 | 0.213 |
-| Go-with-the-Flow | CogVideoX 5B | 46.62 | 309.1 | 0.133 | 26.20 | 0.931 | 6.971 | 0.709 | 0.075 | 0.373 | 0.133 |
-| ParForce | CogVideoX 5B | **29.31** | **143.0** | **0.057** | **31.04** | **0.960** | **3.962** | **0.823** | **0.045** | **0.667** | **0.293** |
-| RealWonder | Wan2.1 1.3B | 35.47 | 252.2 | 0.082 | 29.37 | 0.946 | 5.638 | 0.759 | 0.052 | 0.407 | 0.187 |
-| ParForce | Wan2.1 1.3B | **20.51** | **64.56** | **0.027** | **35.37** | **0.974** | **2.417** | **0.929** | **0.030** | **0.800** | **0.300** |
-| Go-with-the-Track | Wan2.2 14B | **18.81** | 70.18 | 0.029 | 34.00 | 0.975 | 2.251 | 0.922 | **0.028** | 0.820 | 0.313 |
-| ParForce | Wan2.2 14B | 19.93 | **62.00** | **0.025** | **36.55** | **0.976** | **2.238** | **0.936** | 0.029 | **0.860** | **0.327** |
-| Original H3 | H3 33B | 34.39 | 290.7 | 0.141 | 27.25 | 0.932 | 8.826 | 0.677 | 0.082 | 0.873 | 0.320 |
-| ParForce | H3 33B | **22.03** | **69.25** | **0.028** | **33.77** | **0.972** | **3.176** | **0.923** | **0.031** | **0.887** | **0.393** |
 
 ### Student
 
@@ -57,14 +46,8 @@ Both models use four steps with the same first frame and prompt. Red numbers sho
   <img src="assets/parforce-student-row.gif" width="100%" alt="ParForce Student vs. H3 Turbo: Roll into box 88.51 vs. 26.52 (+61.99), paper smoke 96.38 vs. 52.83 (+43.55), and ball and block fall 48.60 vs. 6.45 (+42.15).">
 </p>
 
-**Student benchmark.** VBench and Physics-IQ Verified. Best results are bold, second best are underlined, and Dynamic is unranked. [Evaluation details](https://arxiv.org/html/2611.37479v2#S4).
+<img src="assets/parforce-paper-table-2-student.png" width="100%" alt="Paper Table 2. Student results on VBench and Physics-IQ Verified.">
 
-| Method | Backbone | Steps | Subject ↑ | Background ↑ | Smoothness ↑ | Dynamic | Aesthetic ↑ | Imaging ↑ | Physics-IQ Verified ↑ |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Wan2.2-TI2V | Wan2.2 5B | 50 | 90.89 | 94.11 | 99.21 | 47.95 | 41.49 | <ins>55.60</ins> | 27.70 |
-| CogVideoX-I2V | CogVideoX 5B | 50 | 91.95 | 95.15 | 99.27 | 41.10 | 42.30 | 53.59 | 28.90 |
-| H3 Turbo | H3 33B | 4 | <ins>93.46</ins> | <ins>95.59</ins> | <ins>99.41</ins> | 31.51 | <ins>43.90</ins> | **60.06** | <ins>32.64</ins> |
-| ParForce Student | H3 33B | 4 | **95.42** | **96.81** | **99.63** | 12.33 | **44.74** | 50.06 | **40.00** |
 
 ## Method
 
