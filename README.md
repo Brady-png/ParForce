@@ -14,7 +14,7 @@
 
 <p align="center">
     <a href="https://brady-png.github.io/parforce-project/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=flat" height="28" alt="Project page"></a>
-  <a href="https://brady-png.github.io/parforce-project/assets/paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=flat" height="28" alt="Paper (PDF)"></a>
+  <a href="https://arxiv.org/abs/2611.37479v2"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat" height="28" alt="Paper on arXiv"></a>
   <a href="https://huggingface.co/BRADY99/ParForce"><img src="https://img.shields.io/badge/Model%20Weights-Hugging%20Face-F5C542?style=flat&amp;logo=huggingface&amp;logoColor=white" height="28" alt="Model weights on Hugging Face"></a>
 </p>
 
