@@ -24,31 +24,6 @@
 
 ParForce uses projected particles and surface depth to guide motion and occlusion. A distilled four-step student generates video from a first frame and text.
 
-## Results
-
-### Teacher
-
-Particle and surface-depth conditions with the generated video.
-
-<p align="center">
-  <img src="assets/parforce-teacher-row-1.gif" width="100%" alt="Teacher: soft body in wind, red wine pour, and milk pour, each with particle and depth conditions."><br>
-  <img src="assets/parforce-teacher-row-2.gif" width="100%" alt="Teacher: die on fabric, pull books, and dominoes, each with particle and depth conditions.">
-</p>
-
-<img src="assets/parforce-paper-table-1-teacher.png" width="100%" alt="Paper Table 1. Teacher benchmark on 150 paired cases, with comparisons within each backbone.">
-
-
-### Student
-
-Both models use four steps with the same first frame and prompt. Red numbers show the Physics-IQ score gain over H3 Turbo.
-
-<p align="center">
-  <img src="assets/parforce-student-row.gif" width="100%" alt="ParForce Student vs. H3 Turbo: Roll into box 88.51 vs. 26.52 (+61.99), paper smoke 96.38 vs. 52.83 (+43.55), and ball and block fall 48.60 vs. 6.45 (+42.15).">
-</p>
-
-<img src="assets/parforce-paper-table-2-student.png" width="100%" alt="Paper Table 2. Student results on VBench and Physics-IQ Verified.">
-
-
 ## Method
 
 <img src="assets/method.webp" width="960" alt="ParForce teacher and student architecture, including the physical conditions and the distillation path.">
@@ -60,6 +35,26 @@ Both models use four steps with the same first frame and prompt. Red numbers sho
 | ParForce Student | First frame and prompt | RGB video in four denoiser calls |
 
 During distillation, the teacher supplies guidance from particle and depth sequences while the student learns to generate from the first frame and text.
+
+## Results
+
+### Teacher
+
+Particle and surface-depth conditions with the generated video.
+
+<p align="center">
+  <img src="assets/parforce-teacher-row-1.gif" width="100%" alt="Teacher: soft body in wind, red wine pour, and milk pour, each with particle and depth conditions."><br>
+  <img src="assets/parforce-teacher-row-2.gif" width="100%" alt="Teacher: die on fabric, pull books, and dominoes, each with particle and depth conditions.">
+</p>
+
+### Student
+
+Both models use four steps with the same first frame and prompt. Red numbers show the Physics-IQ score gain over H3 Turbo.
+
+<p align="center">
+  <img src="assets/parforce-student-row.gif" width="100%" alt="ParForce Student vs. H3 Turbo: Roll into box 88.51 vs. 26.52 (+61.99), paper smoke 96.38 vs. 52.83 (+43.55), and ball and block fall 48.60 vs. 6.45 (+42.15).">
+</p>
+
 
 ## Quick start
 
