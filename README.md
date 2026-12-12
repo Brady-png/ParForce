@@ -155,3 +155,18 @@ python -m parforce.conditions.run --manifest plans.json --output runs/conditions
 ## Model terms
 
 The upstream models and runtime retain their own terms. [MiniMax-H3 license](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE) · [Union 2.0 license](https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0/blob/main/LICENSE) · [VideoX-Fun license](runtime/licenses/VideoX-Fun-LICENSE.txt)
+
+## Citation
+
+```bibtex
+@misc{dong2026particleforcingguidingspatiotemporal,
+  title         = {Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation},
+  author        = {Liang Dong and Haowen Xu and Tieyue Yin and Yunfeng Wu
+                   and Jun Sun and Songhua Liu and Yingtian Zou},
+  year          = {2026},
+  eprint        = {2611.37479},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.37479v2}
+}
+```
