@@ -15,7 +15,9 @@
 <p align="center">
     <a href="https://brady-png.github.io/parforce-project/"><img src="https://img.shields.io/badge/Project%20Page-2563EB?style=flat" height="28" alt="Project page"></a>
   <a href="https://arxiv.org/abs/2611.37479v2"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat" height="28" alt="Paper on arXiv"></a>
+  <a href="https://github.com/Brady-png/ParForce/stargazers"><img src="https://img.shields.io/github/stars/Brady-png/ParForce?style=flat&amp;label=GitHub%20Stars&amp;color=3b82f6" height="28" alt="GitHub Stars"></a>
   <a href="https://huggingface.co/BRADY99/ParForce"><img src="https://img.shields.io/badge/Model%20Weights-Hugging%20Face-F5C542?style=flat&amp;logo=huggingface&amp;logoColor=white" height="28" alt="Model weights on Hugging Face"></a>
+  <a href="https://huggingface.co/BRADY99/ParForce"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FBRADY99%2FParForce&amp;query=%24.downloads&amp;label=HF%20downloads%20%2F%20month&amp;color=e6a700&amp;style=flat" height="28" alt="Hugging Face downloads in the past month"></a>
 </p>
 
 <p align="center">
